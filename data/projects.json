@@ -127,7 +127,8 @@
       "Java 17",
       "Solidity",
       "Arbitrum Orbit L3",
-      "AWS services: Cognito, SQS, EKS, AuroraDB, CloudWatch, Lambda",
+      "AWS Cognito",
+      "AWS SQS",
       "Spring",
       "Reactor",
       "TypeScript"
